@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Hello now I am start",
+  "main": "main.js",
+  "scripts": {
+    "start": " node index.js"
+  },
+  "keywords": [
+    "hello",
+    "good"
+  ],
+  "author": "Adarsh Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1"
+  }
+}
